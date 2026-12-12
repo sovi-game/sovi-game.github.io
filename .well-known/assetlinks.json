@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.scitayka.app",
+      "sha256_cert_fingerprints": [
+        "43:9F:E1:D7:0B:E6:F4:19:8F:18:B5:89:36:3C:59:8C:B6:ED:3D:26:C4:72:11:69:84:12:5C:BA:5B:9C:EE:79"
+      ]
+    }
+  }
+]
