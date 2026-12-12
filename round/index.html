@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Раунд в Сови</title>
+<style>
+body{margin:0;background:#faf8f2;color:#23483c;font:18px/1.5 system-ui,sans-serif}
+main{width:min(90%,27rem);margin:9vh auto;text-align:center}
+h1{font-size:1.75rem;margin:.5em 0}a{color:#17624b}img{border-radius:24%}
+.action{display:block;background:#17624b;color:white;padding:14px;border-radius:20px;text-decoration:none;font-weight:bold;margin:24px 0}
+</style></head>
+<body><main><img src="/sovi-icon-192.png" width="84" height="84" alt="Сови">
+<h1>Раунд в Сови</h1><p id="details"></p>
+<p>Если раунд не открылся, установите или обновите Сови в RuStore. Затем снова отсканируйте QR-код камерой телефона и нажмите на ссылку.</p>
+<a class="action" href="https://www.rustore.ru/catalog/app/ru.scitayka.app">Открыть Сови в RuStore</a>
+<a href="/">О тренажёре</a></main>
+<script>
+const names={count:'Счёт',addition:'Сложение',subtraction:'Вычитание',multiplication:'Умножение',division:'Деление'};
+const m=/^#1\.(count|addition|subtraction|multiplication|division)\.(5|10)\.([0-9]{1,3})\.(task|round)\.[a-zA-Z0-9.]{5,90}$/.exec(location.hash);
+if(m) document.querySelector('#details').textContent=names[m[1]]+' · '+m[2]+' заданий'+(+m[3]?' · '+m[3]+' с на '+(m[4]==='task'?'задание':'раунд'):'');
+</script></body></html>
